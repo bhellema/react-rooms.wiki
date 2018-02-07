@@ -88,4 +88,4 @@ Here we three new concepts.
 
 Because the component is a ES6 class we must use `this` to reference variables of the class, where the Stateless Functional Component doesn't have a `this` but is a pure function.
 
-Next section is about [[styles|3---Styles]]
+Next section is about [[styles|3---Styling]]
