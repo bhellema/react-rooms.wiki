@@ -16,5 +16,5 @@ From the react-rooms folder:
 
 ACTION: npm start
 
-Start off by viewing [[Page 1|page1]]
+Start by learning the design of a [[component|2---Header-Component]]
 
