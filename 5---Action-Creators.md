@@ -35,8 +35,9 @@ dispatch(addTodo('Use Redux'))
 
 By using action creators you can add control logic within the action, and return an appropriate action object.
 
-### Thunks
+### Thunks(A thunk is a function that returns a function)
 An action that gets returned can be a FUNCTION not just an object.  redux-thunk middleware will handle returns of functions.
+https://github.com/gaearon/redux-thunk#whats-a-thunk
 
 ### Checkout Redux-Thunk
 Redux Thunk middleware allows you to write action creators that return a function instead of an action. The thunk can be used to delay the dispatch of an action, or to dispatch only if a certain condition is met. The inner function receives the store methods dispatch and getState as parameters.
