@@ -7,7 +7,7 @@ Prerequisites:
 # Background Setup
 To being this project we will create a react based app by installing the command line tool create-react-app.
 
-1. npm i create-react-app
+1. npm -i create-react-app
 
 The following action was performed to create the project
    npx create-react-app react-rooms
